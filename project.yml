@@ -1,6 +1,6 @@
 name: ScaryMaze
 options:
-  bundleIdPrefix: com.YOURDOMAIN   # <-- change this before generating
+  bundleIdPrefix: com.egonz   # <-- change this before generating
   deploymentTarget:
     iOS: "17.0"
   createIntermediateGroups: true
@@ -17,7 +17,7 @@ targets:
           - "**/.DS_Store"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.YOURDOMAIN.scarymaze   # <-- change this
+        PRODUCT_BUNDLE_IDENTIFIER: com.egonz.scarymaze   # <-- change this
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1"        # iPhone only
         IPHONEOS_DEPLOYMENT_TARGET: "17.0"
